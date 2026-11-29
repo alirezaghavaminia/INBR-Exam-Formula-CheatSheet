@@ -927,6 +927,104 @@ $\rho$     & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{kg/m^3}
 \end{secbox}
 
 
+% ======================= I =======================
+\columnbreak
+\topic{J. Sound}{ی - صدا}
+
+% ===== 1 =====
+\begin{secbox}{Fan Sound Power: Quick Estimate}{تخمین سریع توان صوتی فن}
+	\ptext{تخمین تراز کلی توان صوتی فن وقتی داده سازنده در دسترس نیست. هر یک از سه رابطه را می‌توان بر اساس داده‌های معلوم به کار برد.}
+	\ver{SI}{L_W=40+10\log Q+20\log P=67+10\log W+10\log P=94+20\log W-10\log Q\ \ [\mathrm{dB}]}
+	\ver{IP}{L_W=54.7+10\log Q+20\log P=89.7+10\log W+10\log P=124.7+20\log W-10\log Q\ \ [\mathrm{dB}]}
+	\par\vspace{1pt}{\small\noindent
+		\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\extracolsep{\fill}}r@{}}
+			$L_W$ & \multicolumn{4}{l}{{\color{redn}$\mathrm{dB\ re}\ 10^{-12}\,\mathrm{W}$}} & \fa{تراز توان صوتی
+			نسبت به مرجع 
+			$10^{-12}$}\\
+			$Q$   & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{m^3/s}$} & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{cfm}$}    & \fa{دبی هوا}\\
+			$P$   & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{Pa}$}    & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{in.wg}$}  & \fa{فشار استاتیک فن}\\
+			$W$   & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{kW}$}    & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{HP}$}     & \fa{توان نامی موتور}\\
+	\end{tabular*}}
+	\warn{این روابط تقریبی‌اند و توزیع فرکانسی صدا را نشان نمی‌دهند.}
+\end{secbox}
+
+% ===== 2 =====
+\begin{secbox}{Fan Sound Power: ASHRAE Method}{توان صوتی فن به روش اشری}
+	\ptext{محاسبه تراز توان صوتی در هر باند اکتاو. $BFI$ فقط به باندی اضافه می‌شود که فرکانس عبور پره در آن قرار دارد.}
+	\ver{SI}{L_W=K_W+10\log\frac{Q}{0.472}+20\log\frac{P}{249}+BFI+C\ \ [\mathrm{dB}]}
+	\ver{IP}{L_W=K_W+10\log\frac{Q}{1}+20\log\frac{P}{1}+BFI+C\ \ [\mathrm{dB}]}
+	\par\vspace{1pt}{\small\noindent
+		\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\extracolsep{\fill}}r@{}}
+			$L_W,K_W$ & \multicolumn{4}{l}{{\color{redn}$\mathrm{dB}$}} & \fa{تراز توان صوتی و تراز ویژه (از جدول)}\\
+			$Q$       & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{L/s}$} & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{cfm}$}   & \fa{دبی هوا}\\
+			$P$       & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{Pa}$}  & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{in.wg}$} & \fa{فشار فن}\\
+			$BFI,C$   & \multicolumn{4}{l}{{\color{redn}$\mathrm{dB}$}} & \fa{افزایش فرکانس پره و تصحیح راندمان}\\
+	\end{tabular*}}
+	\par\vspace{2pt}{\small\centering
+		\begin{tabular}{@{}lcccccc@{}}
+			\fa{درصد از راندمان بیشینه} & $90$--$100$ & $85$--$89$ & $75$--$84$ & $65$--$74$ & $55$--$64$ & $50$--$54$\\
+			$C\ (\mathrm{dB})$          & $0$ & $3$ & $6$ & $9$ & $12$ & $15$\\
+		\end{tabular}\par}
+	\warn{در این رابطه واحد $Q$ در SI برابر $\mathrm{L/s}$ است، نه $\mathrm{m^3/s}$.}
+\end{secbox}
+
+% ===== 3 =====
+\begin{secbox}{Blade Passing Frequency}{فرکانس عبور پره}
+	\ptext{فرکانس اصلی صدای ناشی از عبور پره‌های فن.}
+	\ver{SI}{f_{BP}=\frac{N\,Z}{60}\ \ [\mathrm{Hz}]}
+	\ver{IP}{f_{BP}=\frac{N\,Z}{60}\ \ [\mathrm{Hz}]}
+	\par\vspace{1pt}{\small\noindent
+		\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.2em}}l@{\extracolsep{\fill}}r@{}}
+			$f_{BP}$ & {\color{redn}$\mathrm{Hz}$}  & \fa{فرکانس عبور پره}\\
+			$N$      & {\color{redn}$\mathrm{rpm}$} & \fa{دور فن}\\
+			$Z$      & {\color{redn}$\text{--}$}    & \fa{تعداد پره‌ها}\\
+	\end{tabular*}}
+\end{secbox}
+
+% ===== 4 =====
+\begin{secbox}{Fan Sound Laws}{قوانین تشابه صوتی فن}
+	\ptext{تغییر تراز توان صوتی فن‌های هم‌خانواده با تغییر دور و قطر. اگر قطر ثابت باشد، فقط جمله دور باقی می‌ماند: $\Delta L_W=50\log(N_2/N_1)$.}
+	\ver{SI}{\Delta L_W=L_{W2}-L_{W1}=50\log\frac{N_2}{N_1}+70\log\frac{D_2}{D_1}\ \ [\mathrm{dB}]}
+	\ver{IP}{\Delta L_W=L_{W2}-L_{W1}=50\log\frac{N_2}{N_1}+70\log\frac{D_2}{D_1}\ \ [\mathrm{dB}]}
+	\par\vspace{1pt}{\small\noindent
+		\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\extracolsep{\fill}}r@{}}
+			$\Delta L_W$ & \multicolumn{4}{l}{{\color{redn}$\mathrm{dB}$}}  & \fa{تغییر تراز توان صوتی}\\
+			$N_1,N_2$    & \multicolumn{4}{l}{{\color{redn}$\mathrm{rpm}$}} & \fa{دور اولیه و ثانویه}\\
+			$D_1,D_2$    & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{m}$} & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{in}$} & \fa{قطر پروانه}\\
+	\end{tabular*}}
+	\warn{رابطه تقریبی است و برای نقطه کاری مشابه و چگالی ثابت هوا اعتبار دارد.}
+\end{secbox}
+
+% ===== 5 =====
+\begin{secbox}{Combining Sound Sources}{ترکیب چند منبع صوتی}
+	\ptext{ترازهای دسی‌بل مستقیماً جمع نمی‌شوند. دو منبع یکسان تراز را حدود $3\ \mathrm{dB}$ افزایش می‌دهند.}
+	\ver{SI}{L_{W,t}=10\log\sum_{i=1}^{n}10^{L_{Wi}/10}\ \ [\mathrm{dB}]}
+	\ver{IP}{L_{W,t}=10\log\sum_{i=1}^{n}10^{L_{Wi}/10}\ \ [\mathrm{dB}]}
+	\par\vspace{1pt}{\small\noindent
+		\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.2em}}l@{\extracolsep{\fill}}r@{}}
+			$L_{W,t}$ & {\color{redn}$\mathrm{dB}$} & \fa{تراز توان صوتی کل}\\
+			$L_{Wi}$  & {\color{redn}$\mathrm{dB}$} & \fa{تراز توان صوتی هر منبع}\\
+			$n$       & {\color{redn}$\text{--}$}   & \fa{تعداد منابع}\\
+	\end{tabular*}}
+\end{secbox}
+
+% ===== 6 =====
+\begin{secbox}{Room Sound Pressure Level}{تراز فشار صوتی در اتاق}
+	\ptext{تبدیل توان صوتی منبع به فشار صوتی در فاصله $r$، شامل میدان مستقیم و بازآوایی.}
+	\ver{SI}{L_p=L_W+10\log\left(\frac{Q_\theta}{4\pi r^2}+\frac{4}{R}\right),\quad R=\frac{S\,\bar{\alpha}}{1-\bar{\alpha}}}
+	\ver{IP}{L_p=L_W+10\log\left(\frac{Q_\theta}{4\pi r^2}+\frac{4}{R}\right)+10.3,\quad R=\frac{S\,\bar{\alpha}}{1-\bar{\alpha}}}
+	\par\vspace{1pt}{\small\noindent
+		\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\hspace{1.2em}}l@{\hspace{0.4em}}l@{\extracolsep{\fill}}r@{}}
+			$L_p,L_W$      & \multicolumn{4}{l}{{\color{redn}$\mathrm{dB}$}} & \fa{تراز فشار و توان صوتی}\\
+			$r$            & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{m}$}   & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{ft}$}   & \fa{فاصله از منبع}\\
+			$S,R$          & {\color{redn}\textsf{\bfseries SI}} & {\color{redn}$\mathrm{m^2}$} & {\color{redn}\textsf{\bfseries IP}} & {\color{redn}$\mathrm{ft^2}$} & \fa{مساحت سطوح و ثابت اتاق}\\
+			$Q_\theta$     & \multicolumn{4}{l}{{\color{redn}$\text{--}$}} & \fa{ضریب جهت‌داری}\\
+			$\bar{\alpha}$ & \multicolumn{4}{l}{{\color{redn}$\text{--}$}} & \fa{ضریب جذب متوسط}\\
+	\end{tabular*}}
+	\warn{اگر صدا از طریق کانال به اتاق می‌رسد، ابتدا افت‌های مسیر را از $L_W$ کم کنید.}
+\end{secbox}
+
+
 
 \end{multicols}
 
